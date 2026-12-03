@@ -7,7 +7,7 @@ import assert from 'node:assert/strict'
 
 export const COLS = ['id', 'category', 'sido', 'sigungu', 'name', 'url', 'phone', 'address', 'region_code', 'lat', 'lng', 'url_scope', 'source_id', 'source_detail', 'collected']
 export const CATEGORIES = ['local_gov', 'local_gov_blog', 'local_gov_news', 'local_gov_promo', 'local_gov_tourism', 'district_office', 'community_center', 'council',
-  'youtube_channel', 'kakao_channel', 'local_gift_card', 'fire_hq', 'fire_station', 'police', 'tax_office', 'employment_center', 'health_center']
+  'youtube_channel', 'kakao_channel', 'local_gift_card', 'fire_hq', 'fire_station', 'fire_safety_center', 'police', 'tax_office', 'employment_center', 'health_center']
 export const SIDO = ['서울특별시', '부산광역시', '대구광역시', '인천광역시', '광주광역시', '대전광역시', '울산광역시', '세종특별자치시', '경기도', '강원특별자치도',
   '충청북도', '충청남도', '전북특별자치도', '전라남도', '경상북도', '경상남도', '제주특별자치도', '전남광주통합특별시']
 export const SCOPES = ['official', 'dedicated', 'parent', 'unverified', 'none']

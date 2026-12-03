@@ -7,6 +7,7 @@ city_sites,각 시청·구청 누리집(직접 확인),각 지방자치단체,,"
 mois_subagency,행정안전부 읍면동 하부행정기관 현황,행정안전부,https://www.data.go.kr/data/15059715/fileData.do,행정복지센터 이름·주소
 kfsi_fire,한국소방안전원 소방정보센터 관련 사이트,한국소방안전원,https://www.kfsi.or.kr/,시·도 소방본부
 fire_hq_menus,각 시·도 소방본부 누리집 소방서 바로가기,각 시·도 소방본부,,소방서
+nfa_119,119안전센터 주소 현황(2023.12.31),소방청,https://www.data.go.kr/,"119안전센터 이름·주소·전화, 공공누리 제1유형"
 police,경찰청 전국 경찰관서 누리집,경찰청,https://www.police.go.kr/user/bbs/BD_selectBbsList.do?q_bbsCode=1038&q_tab=5,
 nts,국세청 전국 세무관서 찾기,국세청,https://www.nts.go.kr/nts/imArea/selectImAreaNmList.do,관할구역 포함
 workplus,고용복지+센터 대표 누리집,고용노동부,https://www.workplus.go.kr/workplusNewIndex.do,
