@@ -1,0 +1,17 @@
+source_id,name,publisher,url,note
+mois_localgov,행정안전부 지자체 누리집 목록,행정안전부,https://www.mois.go.kr/frt/sub/a04/localGovernment/screen.do,시·도·시·군·구 누리집
+laiis_localgov,내고장알리미 지자체 정보,행정안전부,https://www.laiis.go.kr/,"블로그·새소식·홍보·문화관광 주소, 지역코드"
+laiis_council,내고장알리미 지방의회 누리집,행정안전부,https://www.laiis.go.kr/lips/mlo/lcl/localityAssemblyHomeList.do,
+laiis_giftcard,내고장알리미 지역사랑상품권,행정안전부,https://www.laiis.go.kr/,
+city_sites,각 시청·구청 누리집(직접 확인),각 지방자치단체,,"행정구 구청, 행정복지센터 페이지·대표번호(줄마다 source_detail)"
+mois_subagency,행정안전부 읍면동 하부행정기관 현황,행정안전부,https://www.data.go.kr/data/15059715/fileData.do,행정복지센터 이름·주소
+kfsi_fire,한국소방안전원 소방정보센터 관련 사이트,한국소방안전원,https://www.kfsi.or.kr/,시·도 소방본부
+fire_hq_menus,각 시·도 소방본부 누리집 소방서 바로가기,각 시·도 소방본부,,소방서
+police,경찰청 전국 경찰관서 누리집,경찰청,https://www.police.go.kr/user/bbs/BD_selectBbsList.do?q_bbsCode=1038&q_tab=5,
+nts,국세청 전국 세무관서 찾기,국세청,https://www.nts.go.kr/nts/imArea/selectImAreaNmList.do,관할구역 포함
+workplus,고용복지+센터 대표 누리집,고용노동부,https://www.workplus.go.kr/workplusNewIndex.do,
+hira,건강보험심사평가원 병원정보서비스(보건소·보건의료원),건강보험심사평가원,https://www.data.go.kr/data/15001698/openapi.do,이름·누리집·전화만 옮김
+localgov_home_links,각 지자체 누리집 첫 화면 링크 + 손 확인,각 지방자치단체,,유튜브·카카오톡 채널
+gov24,대한민국 공공서비스(혜택) 정보(정부24),행정안전부,https://www.data.go.kr/data/15113968/openapi.do,이용허락범위 제한 없음
+bokjiro_central,중앙부처 복지서비스(복지로),한국사회보장정보원,https://www.data.go.kr/data/15090532/openapi.do,이용허락범위 제한 없음
+bokjiro_local,지자체 복지서비스(복지로),한국사회보장정보원,https://www.data.go.kr/data/15108347/openapi.do,이용허락범위 제한 없음

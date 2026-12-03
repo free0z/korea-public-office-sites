@@ -1,0 +1,16 @@
+# korea-public-office-sites
+
+> 대한민국 관공서 누리집·채널 주소 6,702곳을 한 표로 모은 데이터(CC BY 4.0). 한 줄 = 기관 하나.
+
+- 표: data/sites.csv (UTF-8, 쉼표, 첫 줄이 칸 이름) — 같은 내용 data/sites.jsonl (한 줄에 JSON 하나)
+- 칸 설명: datapackage.json (Frictionless Data Package 표준)
+- 사업(복지·공공서비스) 표: data/services.csv · services.jsonl — 11,427건, 칸: service_id, source_id, name, category, scope(nation/province/city), sido, sigungu, summary, who, criteria, what, how, when, contact, phone, url, targets, regions, collected
+- 지역 사업 찾기: scope=nation 은 전국 공통, 그 밖은 sido·sigungu 또는 regions 칸으로 거르기
+- 출처: data/sources.csv (source_id 로 이어짐)
+- 사람이 고친 기록: data/corrections.csv
+- 칸: id, category, sido, sigungu, name, url, phone, address, region_code, lat, lng, url_scope, source_id, source_detail, collected
+- category: local_gov(시·도·시·군·구청), local_gov_blog, local_gov_news, local_gov_promo, local_gov_tourism, district_office(행정구 구청), community_center(읍·면·동 행정복지센터), council(지방의회), youtube_channel, kakao_channel, local_gift_card(지역사랑상품권 안내), fire_hq(소방본부), fire_station(소방서), police(경찰관서), tax_office(세무서), employment_center(고용복지+센터), health_center(보건소)
+- url_scope: official · dedicated(동 전용 페이지) · parent(동 전용 페이지가 없어 시·군·구청 첫 화면) · unverified(모을 때 안 열림) · none(주소 없음)
+- 지역으로 거르기: sido + sigungu, 또는 region_code(행정표준코드 10자리)
+- 주소는 바뀐다: 매달 점검한다. reports/url_status_*.csv 에 마지막 점검 결과(ok · tls_warning · suspicious_redirect · error_page · 안 열림 까닭)가 있다
+- 출처 표시(CC BY 4.0): 「korea-public-office-sites, 하온랩(free0z), CC BY 4.0」
