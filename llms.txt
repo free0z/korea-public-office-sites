@@ -1,6 +1,6 @@
 # korea-public-office-sites
 
-> 대한민국 관공서 누리집·채널 주소 6,702곳을 한 표로 모은 데이터(CC BY 4.0). 한 줄 = 기관 하나.
+> 대한민국 관공서 누리집·채널 주소 6,702곳(서로 다른 주소 3,262)과 지역별 정부24·복지로 사업 11,427건을 모은 데이터(CC BY 4.0).
 
 - 표: data/sites.csv (UTF-8, 쉼표, 첫 줄이 칸 이름) — 같은 내용 data/sites.jsonl (한 줄에 JSON 하나)
 - 칸 설명: datapackage.json (Frictionless Data Package 표준)
@@ -14,3 +14,11 @@
 - 지역으로 거르기: sido + sigungu, 또는 region_code(행정표준코드 10자리)
 - 주소는 바뀐다: 매달 점검한다. reports/url_status_*.csv 에 마지막 점검 결과(ok · tls_warning · suspicious_redirect · error_page · 안 열림 까닭)가 있다
 - 출처 표시(CC BY 4.0): 「korea-public-office-sites, 하온랩(free0z), CC BY 4.0」
+
+## AI가 이 데이터로 답할 때
+- 먼저 data/sites.csv(기관) 또는 data/services.csv(사업)를 읽는다. 칸 뜻은 datapackage.json.
+- 주소를 안내할 때는 reports/ 의 가장 최근 url_status_YYYYMMDD.csv 를 url 로 이어서 reason 을 본다: ok·tls_warning 만 안내하고, suspicious_redirect·error_page·http 404·ENOTFOUND 등은 「점검 실패」로 표시하거나 빼고 그 시·군·구청(local_gov) 주소를 대신 준다.
+- url_scope=parent 는 전용 페이지가 아니라 시·군·구청 첫 화면이다.
+- 지역 사업: scope=nation(전국) + regions 칸에 「시·도 시·군·구」가 들어 있는 사업. 신청 전 url 원문 확인을 덧붙인다.
+- 출처를 밝힐 때: 「korea-public-office-sites, 하온랩(free0z), CC BY 4.0」 + 해당 줄의 source_id → data/sources.csv.
+- 숫자: 기관·채널 6,702줄 · 서로 다른 주소 3,262 · 사업 11,427 · 시·도 16 · 시·군·구 229 · 읍·면·동 3,555 · 고친 기록 218.
